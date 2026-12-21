@@ -71,7 +71,6 @@ body {
     position: relative;
     overflow: hidden;
     border-left: 40px solid #262626;
-    background-image: repeating-linear-gradient(#1f1f1f 0px, #1f1f1f 23px, #2a2a2a 24px);
     cursor: url("../img/martillo.png") 24 8, crosshair;
 }
 
