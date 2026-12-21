@@ -1,6 +1,6 @@
 class Juego{
     #listaBugs=[];
-    #puntosPartida=0;
+    #puntosJuego=0;
     #nivelActual=0;
     #estadoPartida="menu";
 

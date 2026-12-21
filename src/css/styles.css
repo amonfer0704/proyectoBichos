@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1f1f1f;
+    color: #d1d1d1;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+/* Marcador */
+#marcador {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 20px;
+    background-color: #2c2c2c;
+    border-bottom: 2px solid #1d9e75;
+}
+
+#marcador p {
+    margin: 0;
+}
+
+#marcador span {
+    color: #9fe1cb;
+    font-weight: bold;
+}
+
+#lMensaje {
+    width: 100%;
+    text-align: center;
+    color: #fac775;
+}
+
+/* Botones de los niveles */
+#niveles {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+}
+
+.btnNivel {
+    width: 19%;
+    padding: 6px 0;
+    background-color: transparent;
+    color: #b3b3b3;
+    border: 1px solid #5e5e5e;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btnNivel:hover {
+    border-color: #9fe1cb;
+    color: white;
+}
+
+.activo {
+    background-color: #085041;
+    border-color: #1d9e75;
+    color: white;
+}
+
+/* Zona de juego*/
+#juego {
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    border-left: 40px solid #262626;
+    background-image: repeating-linear-gradient(#1f1f1f 0px, #1f1f1f 23px, #2a2a2a 24px);
+    cursor: url("../img/martillo.png") 24 8, crosshair;
+}
+
+.bicho {
+    position: absolute;
+}
+
+#codigo{
+    color: rgba(255, 255, 255, 0.4);
+    user-select: none;
+}
+/* Pie tipo consola */
+#pie {
+    padding: 8px 20px;
+    background-color: #2c2c2c;
+    border-top: 2px solid #1d9e75;
+    color: #9fe1cb;
+}
+
+#pie p {
+    margin: 0;
+}
+
+#pie p::before {
+    content: "> ";
+    color: #878787;
+}

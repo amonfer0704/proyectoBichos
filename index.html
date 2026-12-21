@@ -22,7 +22,23 @@
         </div>
     </header>
     <main id="juego">
+        <pre id="codigo">
+function calcularMedia(notas) {
+    var suma = 0;
+    for (var i = 0; i <= notas.length; i++) {
+        suma = suma + notas[i];
+    }
+    var media = suma / notas.lenght;
+    return media;
+}
 
+var notas = [7, 5, 9, "8"];
+var media = calcularMedia(notas);
+
+if (media = 5) {
+    console.log("Aprobado");
+}
+        </pre>
     </main>
     <footer id="pie">
         <p>Arregla los bugs antes de que lleguen al cliente</p>
