@@ -71,7 +71,7 @@ body {
     position: relative;
     overflow: hidden;
     border-left: 40px solid #262626;
-    cursor: url("../img/martillo.png") 24 8, crosshair;
+    cursor: url("../img/llave.png") 24 8, crosshair;
 }
 
 .bicho {
@@ -94,7 +94,6 @@ body {
     margin: 0;
 }
 
-#pie p::before {
-    content: "> ";
+#simbolo{
     color: #878787;
 }
